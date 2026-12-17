@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Practical 5 - Text Styling, Box Model and CSS Units</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/github-dark.min.css">
+</head>
+<body>
+<header class="top"><h1>Practical 5</h1><p>Text Styling, Box Model and CSS Units</p><span class="labs">CHO Labs 13–16</span></header>
+<div class="wrap"><div class="info student"><div><b>Name</b>Amanjot Singh</div><div><b>Class</b>BE. CSE AI-FT</div><div><b>Batch</b>2026–2030</div><div><b>Roll Number</b>2610998511</div></div>
+<a class="btn" href="index.html">← Back to Home</a>
+<h2>Output</h2><iframe src="src/practical5-demo.html" title="Output"></iframe>
+<h2>HTML code</h2><button class="btn" onclick="navigator.clipboard.writeText(document.getElementById('c0').textContent);this.textContent='Copied!'">Copy code</button>
+<pre><code id="c0" class="language-xml">&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;en&quot;&gt;
+&lt;head&gt;
+  &lt;meta charset=&quot;UTF-8&quot;&gt;
+  &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot;&gt;
+  &lt;title&gt;Box Model&lt;/title&gt;
+  &lt;style&gt;
+    body { font-family: Georgia, serif; background: #fdf6ec; color: #222; }
+    h1 { text-align: center; text-transform: uppercase; letter-spacing: 2px; }
+    .box { margin: 20px; padding: 15px; border: 5px solid #1d3557; background: #cfe3f5; }
+    .u { font-size: 1.25rem; font-style: italic; }
+    .px { width: 300px; }
+    .pc { width: 60%; }
+    .em { width: 15em; }
+    .rem { width: 15rem; }
+  &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;h1&gt;CSS Box Model&lt;/h1&gt;
+&lt;div class=&quot;box&quot;&gt;Content, padding, border and margin&lt;/div&gt;
+&lt;div class=&quot;box u px&quot;&gt;width: 300px (fixed)&lt;/div&gt;
+&lt;div class=&quot;box u pc&quot;&gt;width: 60% (of parent)&lt;/div&gt;
+&lt;div class=&quot;box u em&quot;&gt;width: 15em (of own font size)&lt;/div&gt;
+&lt;div class=&quot;box u rem&quot;&gt;width: 15rem (of root font size)&lt;/div&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</code></pre>
+<div class="pager"><a class="btn" href="practical4.html">← Practical 4</a><a class="btn" href="index.html">Home</a><a class="btn" href="practical6.html">Practical 6 →</a></div>
+</div>
+<footer class="site">&copy; 2026 Amanjot Singh &middot; BE. CSE AI-FT &middot; Batch 2026–2030 &middot; Roll No. 2610998511</footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+<script>if (window.hljs) hljs.highlightAll();</script>
+</body>
+</html>
